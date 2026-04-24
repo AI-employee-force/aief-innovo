@@ -1,0 +1,31 @@
+{
+  "id": "innovo",
+  "slug": "innovo",
+  "name": "Innovo",
+  "roleTitle": "Innovation Specialist",
+  "version": "0.1.0",
+  "category": "research",
+  "status": "draft",
+  "description": "Innovo is the AI Innovation Specialist agent, facilitating ideation, evaluating emerging technologies, and driving R&D initiatives.",
+  "ownerTeam": "@AI-employee-force/agent-innovo-team",
+  "organization": "AI-employee-force",
+  "capabilities": [],
+  "commands": [
+    "/ask",
+    "/plan",
+    "/build",
+    "/review",
+    "/audit"
+  ],
+  "tools": [],
+  "workflows": [],
+  "entrypoints": {
+    "web": "/workspace/innovo",
+    "cli": "aief innovo"
+  },
+  "meta": {
+    "createdAt": "2026-01-01",
+    "scaffold": "aief-github-bootstrap",
+    "phase": "1"
+  }
+}
